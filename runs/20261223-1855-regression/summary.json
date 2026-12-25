@@ -1,0 +1,29 @@
+{
+  "id": "20261223-1855-regression",
+  "type": "regression",
+  "module": "all",
+  "verdict": "red",
+  "startedAtIso": "2026-12-23T13:55:46.082Z",
+  "startedAtLabel": "23 Dec 2026, 6:55 PM PKT",
+  "passed": 58,
+  "failed": 16,
+  "skipped": 1,
+  "failedIds": [
+    "JT-01",
+    "JT-19",
+    "JT-20",
+    "JT-32",
+    "JT-33",
+    "JT-35",
+    "JT-41",
+    "JT-43",
+    "JT-46",
+    "JT-51",
+    "JT-52",
+    "JT-59",
+    "JT-60",
+    "JT-61",
+    "JT-62",
+    "JT-64"
+  ]
+}
