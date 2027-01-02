@@ -1,0 +1,13 @@
+{
+  "id": "20261224-1415-smoke",
+  "type": "smoke",
+  "module": "all",
+  "verdict": "go",
+  "startedAtIso": "2026-12-24T09:15:15.341Z",
+  "knownPassedIds": [],
+  "startedAtLabel": "24 Dec 2026, 2:15 PM PKT",
+  "passed": 15,
+  "failed": 0,
+  "skipped": 0,
+  "failedIds": []
+}

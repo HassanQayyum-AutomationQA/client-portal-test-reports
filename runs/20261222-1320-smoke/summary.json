@@ -1,0 +1,14 @@
+{
+  "id": "20261222-1320-smoke",
+  "type": "smoke",
+  "module": "all",
+  "verdict": "red",
+  "startedAtIso": "2026-12-22T13:20:43.821Z",
+  "startedAtLabel": "2026-12-22 13:20 UTC",
+  "passed": 14,
+  "failed": 1,
+  "skipped": 1,
+  "failedIds": [
+    "JT-01"
+  ]
+}

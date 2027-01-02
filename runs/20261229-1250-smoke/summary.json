@@ -1,0 +1,17 @@
+{
+  "id": "20261229-1250-smoke",
+  "type": "smoke",
+  "module": "all",
+  "verdict": "nogo",
+  "startedAtIso": "2026-12-29T07:50:07.813Z",
+  "knownPassedIds": [],
+  "startedAtLabel": "29 Dec 2026, 12:50 PM PKT",
+  "passed": 29,
+  "failed": 3,
+  "skipped": 0,
+  "failedIds": [
+    "RES-ALICE-02",
+    "RES-EDIT-09",
+    "RES-EXPORT-04"
+  ]
+}
